@@ -1,4 +1,6 @@
 # Bicicanteiro
 Bicicanteiro é um projeto de horta urbana com composteira integrada que maneja o composto com o auxílio de engrenagens mecânicas movida por pedaladas de bicicleta, visando facilitar o manejo da matéria orgânica. 
+
 A idéia surgiu a partir de iniciativas de espaços de agricultura urbana  desenvolvidas pelo Instituto Permacultura Lab como alternativa para a produção local de composto que poderá ser utilizado na própria área de plantio, reduzindo a necessidade de insumos externos . O projeto integra, empodera e conscientiza as pessoas sobre a importância da produção e consumo de alimentos orgânicos e ainda sobre os problemas socioambientais gerados pela agricultura convencional de larga escala.
+
 No cotidiano das pessoas e da cidade o Bicicanteiro surge como uma forma de  destinação correta de compostos orgânicos residenciais, visando conscientizar a população sobre a questão do lixo. A instalação deste equipamento surgirá também como um potencializador da interação entre as pessoas nos espaços públicos.
